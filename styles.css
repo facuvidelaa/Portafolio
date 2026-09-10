@@ -542,7 +542,7 @@ h1 {
 
 .featured-projects {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
 }
 
@@ -707,6 +707,10 @@ h1 {
 
 .adc-featured-preview img {
   object-position: 38% center;
+}
+
+.dyamplast-featured-preview img {
+  object-position: 43% center;
 }
 
 .private-label {
