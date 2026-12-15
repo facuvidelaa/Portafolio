@@ -1,0 +1,11 @@
+{
+  "name": "facundo-videla-portfolio",
+  "private": true,
+  "scripts": {
+    "check": "node --check script.js && node --check cv.js && node scripts/check-site.cjs",
+    "cv:pdf": "node scripts/export-cv.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

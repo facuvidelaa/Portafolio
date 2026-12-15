@@ -6,18 +6,39 @@ const heroVisual = document.querySelector(".hero-visual");
 const contactForm = document.querySelector("#contact-form");
 const formStatus = document.querySelector(".form-status");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+header?.classList.add("nav-ready");
+if (contactForm) contactForm.hidden = false;
+
+function closeMenu() {
+  header?.classList.remove("nav-open");
+  menuButton?.setAttribute("aria-expanded", "false");
+  menuButton?.setAttribute("aria-label", "Abrir menú");
+}
 
 menuButton?.addEventListener("click", () => {
   const isOpen = header.classList.toggle("nav-open");
   menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
 });
 
 navLinks.forEach((link) => {
   link.addEventListener("click", () => {
-    header.classList.remove("nav-open");
-    menuButton?.setAttribute("aria-expanded", "false");
+    closeMenu();
   });
 });
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && header?.classList.contains("nav-open")) {
+    closeMenu();
+    menuButton?.focus();
+  }
+});
+
+document.addEventListener("click", (event) => {
+  if (header && !header.contains(event.target)) closeMenu();
+});
+
+window.matchMedia("(min-width: 1181px)").addEventListener("change", closeMenu);
 
 contactForm?.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -26,6 +47,11 @@ contactForm?.addEventListener("submit", (event) => {
   const name = formData.get("name").trim();
   const email = formData.get("email").trim();
   const message = formData.get("message").trim();
+  for (const fieldName of ["name", "message"]) {
+    const field = contactForm.elements.namedItem(fieldName);
+    field.setCustomValidity(field.value.trim() ? "" : "Completá este campo con algo más que espacios.");
+  }
+  if (!contactForm.reportValidity()) return;
   const whatsappMessage = [
     "Hola Facundo, te contacto desde tu portfolio.",
     "",
@@ -35,15 +61,25 @@ contactForm?.addEventListener("submit", (event) => {
     `Proyecto: ${message}`,
   ].join("\n");
 
-  formStatus.textContent = "Abriendo WhatsApp...";
+  const whatsappUrl = `https://wa.me/5491134208953?text=${encodeURIComponent(whatsappMessage)}`;
+  const fallback = document.querySelector("#whatsapp-fallback");
+  fallback.href = whatsappUrl;
+  fallback.hidden = false;
+  formStatus.textContent = "Tu mensaje está preparado. Completá el envío en WhatsApp. Si no se abrió, usá el enlace de abajo.";
   window.open(
-    `https://wa.me/5491134208953?text=${encodeURIComponent(whatsappMessage)}`,
+    whatsappUrl,
     "_blank",
     "noopener,noreferrer",
   );
 });
 
-if (reduceMotion) {
+contactForm?.addEventListener("input", (event) => {
+  event.target.setCustomValidity?.("");
+  formStatus.textContent = "";
+  document.querySelector("#whatsapp-fallback").hidden = true;
+});
+
+if (reduceMotion || !("IntersectionObserver" in window)) {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 } else {
   const revealObserver = new IntersectionObserver(
@@ -61,6 +97,7 @@ if (reduceMotion) {
     },
   );
 
+  document.documentElement.classList.add("motion-ready");
   revealItems.forEach((item) => revealObserver.observe(item));
 }
 

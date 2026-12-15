@@ -121,12 +121,12 @@
         </span>
       </a>
 
-      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-navigation">
         <span></span>
         <span></span>
       </button>
 
-      <nav class="site-nav" aria-label="Navegación principal">
+      <nav class="site-nav" id="main-navigation" aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#proyectos">Proyectos</a>
@@ -179,8 +179,8 @@
           </div>
           <div class="metric-card code">&lt;/&gt;</div>
           <div class="metric-card score">
-            <strong>98</strong>
-            <span>Performance</span>
+            <strong>Web</strong>
+            <span>De punta a punta</span>
           </div>
           <div class="metric-card fast">&#9889;</div>
         </div>
@@ -206,7 +206,8 @@
               <span class="tag">Destacado</span>
               <div class="preview-window">
                 <img
-                  src="assets/telorvehc-home.png"
+                  src="assets/telorvehc-home.webp"
+                  width="1265" height="720" loading="lazy" decoding="async"
                   alt="Página principal de la ferretería online Telorvehc"
                 />
               </div>
@@ -220,7 +221,7 @@
               <ul>
                 <li>Node.js, Express y MySQL</li>
                 <li>Frontend responsive con Bootstrap</li>
-                <li>JWT, roles y contraseñas cifradas</li>
+                <li>JWT, roles y hash de contraseñas</li>
                 <li>Mercado Pago, webhooks y emails</li>
               </ul>
               <a
@@ -239,7 +240,8 @@
               <span class="tag">Plataforma privada</span>
               <div class="preview-window adc-featured-preview">
                 <img
-                  src="assets/consorcios-adc-dashboard.png"
+                  src="assets/consorcios-adc-dashboard.webp"
+                  width="1915" height="941" loading="lazy" decoding="async"
                   alt="Panel principal del sistema de gestión de consorcios ADC"
                 />
               </div>
@@ -265,7 +267,8 @@
               <span class="tag">Institucional</span>
               <div class="preview-window dyamplast-featured-preview">
                 <img
-                  src="assets/dyamplast-home.png"
+                  src="assets/dyamplast-home.webp"
+                  width="1904" height="941" loading="lazy" decoding="async"
                   alt="Página principal del sitio institucional DYAMPLAST"
                 />
               </div>
@@ -294,23 +297,6 @@
           </article>
         </div>
 
-        <div class="project-list reveal-list" aria-label="Más proyectos">
-          <article>
-            <div class="mini-preview alternate"></div>
-            <h3>Web informativa</h3>
-            <p>Responsive layout</p>
-          </article>
-          <article>
-            <div class="mini-preview dark"></div>
-            <h3>Interfaz interactiva</h3>
-            <p>JavaScript</p>
-          </article>
-          <article>
-            <div class="mini-preview shop"></div>
-            <h3>Página de contacto</h3>
-            <p>Formularios y CTA</p>
-          </article>
-        </div>
       </section>
 
       <section class="about-tech" id="sobre-mi">
@@ -441,7 +427,7 @@
           </div>
         </div>
 
-        <form class="contact-form" id="contact-form">
+        <form class="contact-form" id="contact-form" hidden>
           <label>
             Nombre
             <input
@@ -449,6 +435,7 @@
               name="name"
               autocomplete="name"
               placeholder="Tu nombre"
+              maxlength="120"
               required
             />
           </label>
@@ -459,6 +446,7 @@
               name="email"
               autocomplete="email"
               placeholder="tu@email.com"
+              maxlength="254"
               required
             />
           </label>
@@ -468,6 +456,7 @@
               name="message"
               rows="5"
               placeholder="Contame brevemente sobre tu proyecto"
+              maxlength="2000"
               required
             ></textarea>
           </label>
@@ -475,7 +464,9 @@
             Enviar por WhatsApp <span>&rarr;</span>
           </button>
           <p class="form-status" aria-live="polite"></p>
+          <a id="whatsapp-fallback" href="https://wa.me/5491134208953" target="_blank" rel="noopener noreferrer" hidden>Abrir el mensaje en WhatsApp</a>
         </form>
+        <noscript><p>Para contactarme, <a href="https://wa.me/5491134208953">abrí WhatsApp</a> o <a href="mailto:videlafacundo2004@gmail.com">enviame un email</a>.</p></noscript>
       </section>
     </main>
 

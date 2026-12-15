@@ -3,290 +3,118 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CV | Facundo Videla</title>
-    <meta
-      name="description"
-      content="Currículum de Facundo Videla, desarrollador Full Stack con proyectos web en producción."
-    />
-    <meta name="theme-color" content="#5ca4c8" />
+    <title>CV de Facundo Videla | Desarrollador Full Stack</title>
+    <meta name="description" content="CV de Facundo Videla. Desarrollador Full Stack con JavaScript, Node.js, React y bases de datos. Experiencia freelance con proyectos en producción." />
+    <meta name="theme-color" content="#183c50" />
     <link rel="canonical" href="https://facundovidela.dev/cv.html" />
     <meta property="og:type" content="profile" />
     <meta property="og:locale" content="es_AR" />
     <meta property="og:url" content="https://facundovidela.dev/cv.html" />
-    <meta property="og:title" content="CV | Facundo Videla" />
-    <meta
-      property="og:description"
-      content="Currículum de Facundo Videla, desarrollador Full Stack con proyectos web en producción."
-    />
-    <meta property="og:image" content="https://facundovidela.dev/assets/facundo-videla-cv.jpg" />
-    <meta property="og:image:alt" content="Retrato profesional de Facundo Videla" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:url" content="https://facundovidela.dev/cv.html" />
-    <meta name="twitter:title" content="CV | Facundo Videla" />
-    <meta
-      name="twitter:description"
-      content="Currículum de Facundo Videla, desarrollador Full Stack con proyectos web en producción."
-    />
-    <meta name="twitter:image" content="https://facundovidela.dev/assets/facundo-videla-cv.jpg" />
+    <meta property="og:title" content="CV de Facundo Videla | Desarrollador Full Stack" />
+    <meta property="og:description" content="JavaScript, Node.js, Express, React, Next.js, MySQL y MongoDB. Proyectos para clientes reales en producción." />
+    <meta property="og:image" content="https://facundovidela.dev/assets/og-image.png" />
+    <meta property="og:image:alt" content="Facundo Videla, desarrollador Full Stack" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CV de Facundo Videla | Desarrollador Full Stack" />
+    <meta name="twitter:description" content="Experiencia, proyectos y habilidades de desarrollo web." />
+    <meta name="twitter:image" content="https://facundovidela.dev/assets/og-image.png" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/assets/favicon-48x48.png" sizes="48x48" type="image/png" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
     <link rel="stylesheet" href="cv.css" />
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="cv.js" defer></script>
   </head>
   <body>
-    <header class="cv-toolbar">
-      <a class="back-link" href="index.html">&larr; Volver al portfolio</a>
-      <button class="print-button" type="button" id="print-cv">Imprimir / Guardar PDF</button>
-    </header>
-
+    <nav class="cv-toolbar" aria-label="Acciones del currículum">
+      <a href="index.html">← Volver al portafolio</a>
+      <div class="cv-actions">
+        <a class="download" href="assets/Facundo_Videla_Desarrollador_Full_Stack.pdf" download>Descargar CV en PDF</a>
+        <a href="assets/cv-facundo-videla-ats.pdf" download>PDF sin foto</a>
+        <button type="button" id="print-cv" hidden>Imprimir CV</button>
+      </div>
+    </nav>
     <main class="cv-sheet">
-      <header class="cv-heading">
-        <div class="cv-intro">
-          <p class="eyebrow">Full Stack Developer</p>
-          <h1>Facundo Videla</h1>
-          <p class="headline-stack">JavaScript &bull; Node.js &bull; Express &bull; APIs REST &bull; HTML &bull; CSS &bull; MySQL &bull; MongoDB</p>
-          <p class="profile">
-            T&eacute;cnico en Programaci&oacute;n de Sistemas y desarrollador Full Stack con experiencia
-            creando aplicaciones web para clientes reales. Construyo soluciones completas, desde
-            interfaces responsive y experiencia de usuario hasta APIs REST, bases de datos,
-            integraciones y despliegues en producci&oacute;n.
-          </p>
-          <div class="contact-data">
-            <a href="mailto:videlafacundo2004@gmail.com">
-              <i data-lucide="mail" aria-hidden="true"></i>
-              <span>videlafacundo2004@gmail.com</span>
-            </a>
-            <a href="https://wa.me/5491134208953">
-              <i data-lucide="phone" aria-hidden="true"></i>
-              <span>+54 9 11 3420-8953</span>
-            </a>
-            <a href="https://www.linkedin.com/in/facu-videla">
-              <i data-lucide="linkedin" aria-hidden="true"></i>
-              <span>linkedin.com/in/facu-videla</span>
-            </a>
-            <a href="https://github.com/facuvidelaa">
-              <i data-lucide="github" aria-hidden="true"></i>
-              <span>github.com/facuvidelaa</span>
-            </a>
-            <a href="https://facundovidela.dev/">
-              <i data-lucide="globe" aria-hidden="true"></i>
-              <span>facundovidela.dev</span>
-            </a>
-            <span>
-              <i data-lucide="map-pin" aria-hidden="true"></i>
-              <span>Buenos Aires, Argentina</span>
-            </span>
-          </div>
-        </div>
-        <div class="cv-photo">
-          <img src="assets/facundo-videla-cv.jpg" alt="Retrato profesional de Facundo Videla" />
+      <header>
+        <img class="portrait" src="assets/facundo-videla-cv.jpg" alt="Facundo Videla" />
+        <h1>Facundo Videla</h1>
+        <p class="cv-role">Desarrollador Full Stack</p>
+        <div class="contact-data">
+          <p>Buenos Aires, Argentina | <a href="tel:+5491134208953">+54 9 11 3420-8953</a> | <a href="mailto:videlafacundo2004@gmail.com">videlafacundo2004@gmail.com</a></p>
+          <p><a href="https://facundovidela.dev/">facundovidela.dev</a> | <a href="https://github.com/facuvidelaa">github.com/facuvidelaa</a> | <a href="https://www.linkedin.com/in/facu-videla">linkedin.com/in/facu-videla</a></p>
         </div>
       </header>
-
-      <div class="cv-layout recruiter-layout">
-        <div class="cv-main">
-          <section>
-            <div class="section-title">
-              <h2>Proyectos en producci&oacute;n</h2>
-              <span>Desarrollo integral</span>
-            </div>
-
-            <article class="cv-project">
-              <div class="project-heading">
-                <div>
-                  <h3>Telorvehc</h3>
-                  <p>E-commerce para ferreter&iacute;a | Cliente real</p>
-                </div>
-                <a href="https://www.telorvehc.store">telorvehc.store</a>
-              </div>
-              <p>
-                Desarrollo integral de una tienda online responsive con cat&aacute;logo, carrito,
-                autenticaci&oacute;n, pagos y gesti&oacute;n administrativa.
-              </p>
-              <ul>
-                <li>Cat&aacute;logo responsive con m&aacute;s de 2.000 productos y experiencia de compra completa.</li>
-                <li>Panel administrativo para gestionar productos, precios, pedidos e im&aacute;genes.</li>
-                <li>API REST, autenticaci&oacute;n JWT, roles y persistencia en MySQL/MariaDB.</li>
-                <li>Mercado Pago, webhooks, importaci&oacute;n Excel/JSON y emails con Nodemailer.</li>
-              </ul>
-              <p class="project-stack">Node.js | Express | MySQL | JavaScript | Bootstrap | Mercado Pago</p>
-            </article>
-
-            <article class="cv-project">
-              <div class="project-heading">
-                <div>
-                  <h3>Sistema de Gesti&oacute;n de Consorcios ADC</h3>
-                  <p>Plataforma administrativa privada</p>
-                </div>
-                <span>En producci&oacute;n</span>
-              </div>
-              <p>
-                Plataforma administrativa para centralizar consorcios, unidades, gastos, pagos,
-                liquidaciones, deuda, documentos y comunicaciones mensuales.
-              </p>
-              <ul>
-                <li>Interfaz administrativa responsive con flujos adaptados al trabajo mensual.</li>
-                <li>API y l&oacute;gica para expensas, prorrateos, saldos, deuda y estados financieros.</li>
-                <li>Generaci&oacute;n y protecci&oacute;n de PDF, exportaci&oacute;n a Excel y archivos en R2.</li>
-                <li>Correos masivos con progreso, cancelaci&oacute;n y prevenci&oacute;n de duplicados.</li>
-              </ul>
-              <p class="project-stack">Node.js | Express | MongoDB | EJS | PDFKit | Nodemailer | R2</p>
-            </article>
-
-            <article class="cv-project">
-              <div class="project-heading">
-                <div>
-                  <h3>DYAMPLAST</h3>
-                  <p>Sitio web institucional | Cliente real</p>
-                </div>
-                <a href="https://dyamplast.com.ar">dyamplast.com.ar</a>
-              </div>
-              <p>
-                Sitio institucional para una f&aacute;brica argentina dedicada a la fabricaci&oacute;n y
-                comercializaci&oacute;n de cables y conductores el&eacute;ctricos.
-              </p>
-              <ul>
-                <li>Dise&ntilde;o responsive para celulares, tablets y computadoras.</li>
-                <li>Cat&aacute;logo de categor&iacute;as, carrusel autom&aacute;tico e informaci&oacute;n institucional.</li>
-                <li>Formulario con validaci&oacute;n, env&iacute;o por correo con Nodemailer y protecci&oacute;n honeypot.</li>
-                <li>Google Maps, WhatsApp, SEO b&aacute;sico, sitemap, robots.txt y datos estructurados.</li>
-              </ul>
-              <p class="project-stack">Next.js | React | TypeScript | Node.js | Nodemailer | Hostinger</p>
-            </article>
-          </section>
-
-          <section>
-            <div class="section-title">
-              <h2>Logros destacados</h2>
-            </div>
-            <ul class="achievement-list">
-              <li>Sistemas web para clientes reales, actualmente en producci&oacute;n.</li>
-              <li>Interfaces responsive conectadas con APIs, datos y paneles administrativos.</li>
-              <li>Pagos, autenticaci&oacute;n, PDFs, emails y almacenamiento externo.</li>
-              <li>Relevamiento, modelado, despliegue y mantenimiento de productos.</li>
+      <nav class="sections" aria-label="Secciones del CV"><a href="#experiencia">Experiencia</a><a href="#habilidades">Habilidades</a><a href="#educacion">Educación</a><a href="#idiomas">Idiomas</a></nav>
+      <section aria-labelledby="perfil">
+        <h2 id="perfil">Perfil profesional</h2>
+        <p>Técnico en Programación de Sistemas y Desarrollador Full Stack con experiencia freelance en proyectos para clientes reales. Desarrollé y desplegué <strong>tres aplicaciones web en producción</strong> utilizando JavaScript, TypeScript, React, Next.js, Node.js y bases de datos SQL y NoSQL. Experiencia en desarrollo de APIs REST, autenticación, integración de pagos y automatización de procesos administrativos.</p>
+      </section>
+      <section aria-labelledby="experiencia">
+        <h2 id="experiencia">Experiencia laboral</h2>
+        <article class="entry">
+          <h3>Desarrollador Full Stack | Freelance</h3>
+          <p class="entry-meta">2025 - Actualidad | Buenos Aires, Argentina</p>
+          <div class="project">
+            <a class="preview" href="assets/consorcios-adc-dashboard.webp" aria-label="Ampliar captura de Panel de administración de ADC"><img loading="lazy" src="assets/consorcios-adc-dashboard.webp" alt="Panel de administración de ADC" /></a>
+            <h3>Sistema de Gestión de Consorcios ADC | Plataforma privada</h3>
+            <ul>
+              <li>Relevé los requisitos y desarrollé una plataforma administrativa con <strong>Node.js, Express, MongoDB y Mongoose</strong>. Me encargué del despliegue y mantenimiento en producción.</li>
+              <li>Implementé la liquidación de expensas con prorrateos configurables, cálculo de intereses, saldos y estados financieros.</li>
+              <li>Automaticé la generación de PDF y reportes de Excel e integré el almacenamiento en <strong>Cloudflare R2</strong>.</li>
+              <li>Implementé el envío masivo de correos con controles para evitar duplicados.</li>
             </ul>
-          </section>
-
-          <section>
-            <div class="section-title">
-              <h2>Experiencia laboral</h2>
-            </div>
-
-            <article class="experience-item featured-experience">
-              <div class="experience-heading">
-                <div>
-                  <h3>Desarrollador Full Stack Freelance</h3>
-                  <p>Buenos Aires</p>
-                </div>
-                <span>2025 - Actualidad</span>
-              </div>
-              <p>
-                Desarrollo aplicaciones web para clientes reales, desde el relevamiento y la
-                interfaz hasta la l&oacute;gica de negocio, integraciones y puesta en producci&oacute;n.
-              </p>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-heading">
-                <div>
-                  <h3>Operario | DyAmplast</h3>
-                  <p>Villa Bosch</p>
-                </div>
-                <span>Nov. 2024 - Actualidad</span>
-              </div>
-              <p>
-                Operaci&oacute;n y monitoreo de maquinaria, organizaci&oacute;n de procesos, seguimiento de
-                tareas y resoluci&oacute;n de problemas operativos.
-              </p>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-heading">
-                <div>
-                  <h3>Soporte IT Trainee | Xperts Consulting</h3>
-                  <p>CABA</p>
-                </div>
-                <span>Sep. 2024 - Nov. 2024</span>
-              </div>
-              <p>Diagn&oacute;stico de incidencias de hardware y software, asistencia a usuarios y soporte t&eacute;cnico inicial.</p>
-            </article>
-          </section>
-        </div>
-
-        <aside class="cv-sidebar">
-          <section>
-            <h2>Stack principal</h2>
-            <div class="stack-group">
-              <h3>Backend</h3>
-              <p>Node.js, Express, APIs REST, JWT, bcrypt</p>
-            </div>
-            <div class="stack-group">
-              <h3>Frontend</h3>
-              <p>JavaScript, TypeScript, React, Next.js, HTML, CSS, Bootstrap, EJS</p>
-            </div>
-            <div class="stack-group">
-              <h3>Datos</h3>
-              <p>MySQL, MariaDB, MongoDB, Mongoose, PostgreSQL</p>
-            </div>
-            <div class="stack-group">
-              <h3>Integraciones</h3>
-              <p>Mercado Pago, Nodemailer, PDFKit, XLSX, Multer, Cloudflare R2</p>
-            </div>
-            <div class="stack-group">
-              <h3>Herramientas</h3>
-              <p>Git, GitHub, Postman, Linux, Bash, Hostinger</p>
-            </div>
-          </section>
-
-          <section>
-            <h2>Fortalezas</h2>
-            <ul class="side-list">
-              <li>Interfaces responsive y usables.</li>
-              <li>APIs, integraciones y servicios externos.</li>
-              <li>Modelado de datos y l&oacute;gica de negocio.</li>
-              <li>Despliegue y mantenimiento en producci&oacute;n.</li>
+          </div>
+          <div class="project">
+            <a class="preview" href="assets/telorvehc-home.webp" aria-label="Ampliar captura de Tienda de Telorvehc"><img loading="lazy" src="assets/telorvehc-home.webp" alt="Tienda de Telorvehc" /></a>
+            <h3>Telorvehc | E-commerce para ferretería <a class="project-link" href="https://www.telorvehc.store">www.telorvehc.store</a></h3>
+            <ul>
+              <li>Desarrollé <strong>APIs REST</strong> y un panel para gestionar <strong>más de 2.000 productos</strong> e importarlos en lote desde Excel.</li>
+              <li>Implementé autenticación JWT y autorización por roles. Integré <strong>Mercado Pago</strong> y webhooks para registrar pagos.</li>
             </ul>
-          </section>
-
-          <section>
-            <h2>Educaci&oacute;n</h2>
-            <article class="sidebar-item">
-              <h3>Tecnicatura en Programaci&oacute;n de Sistemas</h3>
-              <p>UCES | 2023 - 2026</p>
-              <p>Finalizado</p>
-            </article>
-            <article class="sidebar-item">
-              <h3>Reparaci&oacute;n y Armado de PC</h3>
-              <p>ISA | 2022</p>
-            </article>
-            <article class="sidebar-item">
-              <h3>Curso de Ingl&eacute;s</h3>
-              <p>CUI | 2023</p>
-            </article>
-          </section>
-
-          <section>
-            <h2>Conocimientos</h2>
-            <p class="compact-copy">
-              POO, arquitectura cliente-servidor, CRUD, consumo de APIs, variables de
-              entorno y testing con Postman.
-            </p>
-          </section>
-
-          <section>
-            <h2>Idiomas</h2>
-            <p class="compact-copy">Espa&ntilde;ol nativo | Ingl&eacute;s t&eacute;cnico para lectura de documentaci&oacute;n</p>
-          </section>
-        </aside>
-      </div>
+          </div>
+          <div class="project">
+            <a class="preview" href="assets/dyamplast-home.webp" aria-label="Ampliar captura de Catálogo de DYAMPLAST"><img loading="lazy" src="assets/dyamplast-home.webp" alt="Catálogo de DYAMPLAST" /></a>
+            <h3>DYAMPLAST | Sitio institucional <a class="project-link" href="https://dyamplast.com.ar">dyamplast.com.ar</a></h3>
+            <ul>
+              <li>Desarrollé el catálogo responsive con <strong>React, Next.js y TypeScript</strong> y optimicé el SEO con datos estructurados.</li>
+              <li>Integré Google Maps, WhatsApp y un formulario con Nodemailer. Desplegué el sitio en Hostinger.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="entry">
+          <h3>Digitalizador de documentos | Cardinal System</h3>
+          <p class="entry-meta"><time datetime="2026-12-02">Diciembre 2026</time> - Actualidad</p>
+          <p>Digitalizo documentos en papel para facilitar su archivo, conservación y consulta electrónica.</p>
+        </article>
+        <article class="entry">
+          <h3>Operario | DYAMPLAST</h3>
+          <p class="entry-meta">Noviembre 2024 - Noviembre 2026 | Villa Bosch, Buenos Aires</p>
+          <p>Operé y supervisé maquinaria y resolví incidencias operativas.</p>
+        </article>
+        <article class="entry">
+          <h3>Soporte IT Trainee | Xperts Consulting</h3>
+          <p class="entry-meta">Septiembre 2024 - Noviembre 2024 | CABA</p>
+          <p>Diagnostiqué y resolví incidencias de hardware y software y brindé soporte a usuarios.</p>
+        </article>
+      </section>
+      <section class="skills" aria-labelledby="habilidades">
+        <h2 id="habilidades">Habilidades técnicas</h2>
+        <p><strong>Frontend:</strong> JavaScript, TypeScript, React, Next.js, HTML5, CSS3, Bootstrap, EJS, Responsive Design.</p>
+        <p><strong>Backend:</strong> Node.js, Express.js, APIs REST, JWT, bcrypt.</p>
+        <p><strong>Bases de datos:</strong> SQL, MySQL, MariaDB, PostgreSQL, MongoDB, Mongoose.</p>
+        <p><strong>Herramientas:</strong> Git, GitHub, Postman, Linux, Bash, Hostinger.</p>
+        <p><strong>Integraciones:</strong> Mercado Pago, webhooks, Nodemailer, Cloudflare R2.</p>
+        <p><strong>Otros conocimientos:</strong> Programación Orientada a Objetos (POO), arquitectura cliente-servidor, operaciones CRUD, modelado de datos, generación de PDF y procesamiento de archivos Excel.</p>
+      </section>
+      <section class="education" aria-labelledby="educacion">
+        <h2 id="educacion">Educación</h2>
+        <p><strong>Tecnicatura en Programación de Sistemas</strong> | UCES | 2023 - 2026 | <strong>Finalizada</strong></p>
+        <p><strong>Reparación y Armado de PC</strong> | ISA | 2022</p>
+      </section>
+      <section aria-labelledby="idiomas">
+        <h2 id="idiomas">Idiomas</h2>
+        <p>Español nativo. Inglés técnico para lectura y comprensión de documentación | Curso de inglés, CUI, 2023.</p>
+      </section>
     </main>
-
-    <script>
-      window.addEventListener("DOMContentLoaded", () => {
-        window.lucide?.createIcons();
-        document.querySelector("#print-cv").addEventListener("click", () => window.print());
-      });
-    </script>
+    <dialog aria-label="Captura ampliada"><form method="dialog"><button>Cerrar</button></form><img alt="" /></dialog>
   </body>
 </html>

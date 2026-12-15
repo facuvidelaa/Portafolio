@@ -1,6 +1,7 @@
 # Archivos temporales generados durante pruebas locales
 output/
 tmp/
+node_modules/
 
 # Cachés y archivos del sistema
 .DS_Store
